@@ -6,6 +6,11 @@
   height: 40vmin;
   pointer-events: none;
 }
+.titre-principal {
+  color: darkblue;
+  font-size: 28px;
+  text-align: center;
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
